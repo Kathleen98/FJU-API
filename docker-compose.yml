@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: fju-postgres
+    environment:
+      POSTGRES_DB: fju
+      POSTGRES_USER: fju
+      POSTGRES_PASSWORD: fju
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
